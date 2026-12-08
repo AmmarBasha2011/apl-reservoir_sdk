@@ -1,0 +1,20 @@
+{
+  "name": "reservoir_sdk",
+  "package": "reservoir-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة reservoir_sdk — مكتبة examples للغة APL للغة APL",
+  "description": "مكتبة examples للغة APL. كلمات عربية للغة APL تلف حزمة examples.",
+  "entry": "reservoir_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "reservoir-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "reservoir_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-reservoir_sdk"
+}
